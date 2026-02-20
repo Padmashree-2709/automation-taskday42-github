@@ -1,3 +1,6 @@
+
+# Updated test
+
 from utils.driver_setup import get_driver
 from pages.login_page import LoginPage
 from pages.products_page import ProductsPage
